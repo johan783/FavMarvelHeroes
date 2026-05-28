@@ -1,0 +1,142 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+
+
+	
+  <meta charset="UTF-8">
+  <meta name="description" content="Free Web tutorials">
+  <meta name="keywords" content="HTML, CSS, JavaScript">
+  <meta name="author" content="Johan Murphy">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Photo Gallery</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('Pirate Background.png');
+            background-size: cover;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            text-align: center;
+            background-color: rgba(4, 18, 181, 0.8);
+            padding: 20px;
+            margin: 20px;
+        }
+        h1 {
+            color: #333;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-gap: 15px;
+            justify-items: center;
+        }
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transform: scale(1);
+            transition: 0.3s ease;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+            transition: 0.3s ease;
+thats the first part
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 style="color:red;">Welcome to my favourite Marvel Heroes</h1> 
+        <p style="color:red;">AMAZING MARVEL HEROES</p>
+
+
+<div style="position:fixed; top:60px; left:10px; z-index:1001;">
+  <button onclick="alert('Welcome to my Marvel Heroes website! Instructions:Scroll through the gallery to see all heroes. Click on any hero image to view detailed information about them.')"
+          style="padding:12px 25px; font-size:16px; background-color:red; color:white; border:none; border-radius:8px; cursor:pointer;">
+    How to Use
+  </button>
+</div>
+
+
+        <div class="gallery">
+
+<a href="ironmaninfo.html">
+            <img src="Ironman1.png" alt="Iron Man">
+</a>
+
+<a href="wolverineinfo.html">   
+            <img src="Wolverine.png" alt="Wolverine">
+</a>
+
+<a href="Moonknightinfo.html">
+            <img src="Moonknight.png" alt="MoonKnight">
+</a>
+
+<a href="Spidermaninfo.html">
+            <img src="Spiderman.png" alt="Spiderman">
+</a>
+
+<a href="Doctorstrangeinfo.html">
+            <img src="Strange.png" alt="Dr Strange">
+</a>
+
+<a href="Daredevilinfo.html">
+            <img src="DD.png" alt="Dare Devil">
+</a>
+
+<a href="blackpantherinfo.html">
+            <img src="BP.png" alt="Black Panther">
+</a>
+
+<a href="hulkinfo.html">
+            <img src="hulk.png" alt="Hulk">
+</a>
+
+            
+        </div>
+    <!-- Ghost Rider Section -->
+<div style="text-align:center; margin:40px 0;">
+
+  <!-- Ghost Rider Image -->
+  <img src="GhostRider.png" alt="Ghost Rider" style="width:200px; height:auto; border-radius:10px; box-shadow: 0 4px 8px rgba(0,0,0,0.3);">
+
+  <!-- Ghost Rider Info Table -->
+  <h2 style="color:orange; font-size:32px; margin-top:20px; text-shadow: 1px 1px 2px black;">Ghost Rider</h2>
+  <table border="1" style="margin:auto; color:yellow; border-collapse: collapse; width:60%; font-size:18px; text-align:left; box-shadow: 0 0 10px orange;">
+    <tr style="background-color:#330000;">
+      <th style="padding:8px;">Attribute</th>
+      <th style="padding:8px;">Details</th>
+    </tr>
+    <tr style="background-color:#440000;">
+      <td style="padding:8px;">Real Name</td>
+      <td style="padding:8px;">Johnny Blaze</td>
+    </tr>
+    <tr style="background-color:#550000;">
+      <td style="padding:8px;">Main Power</td>
+      <td style="padding:8px;">Penance Stare, Hellfire manipulation, Superhuman strength</td>
+    </tr>
+    <tr style="background-color:#660000;">
+      <td style="padding:8px;">Skills</td>
+      <td style="padding:8px;">Motorcycle combat, tracking, fear induction</td>
+    </tr>
+    <tr style="background-color:#770000;">
+      <td style="padding:8px;">Hero Type</td>
+      <td style="padding:8px;">Antihero / Vigilante</td>
+    </tr>
+  </table>
+</div>
+
+
+
+</body>
+</html>
+
